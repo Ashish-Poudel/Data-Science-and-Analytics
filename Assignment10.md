@@ -1,5 +1,5 @@
 
-# Linear Regression Using R² Score
+# Linear Regression
 
 ## 1. Introduction
 
