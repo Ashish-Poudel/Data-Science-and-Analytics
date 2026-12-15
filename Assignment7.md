@@ -25,7 +25,7 @@ Where:
 - `p` = Proportion of observations in category 1
 - `q` = Proportion of observations in category 0
 
-## 5. Numerical Example
+## Numerical Example
 
 **Question:** Calculate the point biserial correlation between study group (Studied/Not Studied) and examination marks of 10 students.
 
@@ -126,7 +126,7 @@ The same value is obtained, so the answer is correct.
 
 ---
 
-## 6. Interpretation
+## Interpretation
 
 ### Meaning of the sign
 
@@ -155,7 +155,7 @@ The same value is obtained, so the answer is correct.
 
 ---
 
-## 7. Testing Significance
+## Testing Significance
 
 To check whether the correlation is statistically significant, a **t-test** is used:
 
